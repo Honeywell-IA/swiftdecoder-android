@@ -1,54 +1,60 @@
-apply plugin: 'com.android.application'
-
 buildscript {
     repositories {
+        jcenter()
         google()
         mavenCentral()
     }
     dependencies {
-        classpath 'com.android.tools.build:gradle:7.4.2'
+        classpath 'com.android.tools.build:gradle:8.12.2'
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:1.8.20"
     }
 }
+apply plugin: 'com.android.application'
 
 android {
-    compileSdkVersion 34
+    namespace 'com.sampleopenocr'
+    compileSdk 37
 
     defaultConfig {
-        applicationId "com.genericocr"
-        minSdkVersion 29
-        targetSdkVersion 34
+        applicationId "com.honeywell.pss.swiftdecoder.sampleopenocr"
+        minSdk 30
+        targetSdk 37
+        versionCode 1
+        versionName "1.0"
+
     }
 
     buildTypes {
         release {
             minifyEnabled true
-            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.txt'
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
-        packagingOptions {
-            pickFirst  '**/*.so'
-        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
     }
 }
 
 repositories {
 
+    google()
+    mavenCentral()
     maven {
-        
-        // Replace <TOKEN> with the token generated for your account
-        url = uri("https://maven.pkg.github.com/Honeywell-IA/swiftdecoder-android")
 
+        url = uri("https://maven.pkg.github.com/HON-IA-SD/swiftdecoder-android")
         credentials {
-            username = '<GITHUB-USERNAME>'
-            password = '<TOKEN>'
+            username = '<GITHUB-USERNAME>' // Replace <GITHUB-USERNAME> with the token generated for your account
+            password = '<TOKEN>' // Replace <TOKEN> with the token generated for your account
         }
     }
-
 }
 
 dependencies {
-    //Replace x.x.x with the required version
-    implementation 'androidx.annotation:annotation:1.5.0'
-    implementation 'androidx.core:core:1.5.0'
-    implementation 'com.honeywell:swiftdecoder:x.x.x'
-    implementation 'com.honeywell:swiftocr:x.x.x'
+
+    implementation "com.honeywell:swiftdecoder:6.9.2"
+    implementation "com.honeywell:swiftocr:6.9.2"
+    implementation "androidx.appcompat:appcompat:1.7.0"
+    implementation "com.google.android.material:material:1.12.0"
+
 }

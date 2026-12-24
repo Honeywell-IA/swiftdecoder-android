@@ -1,9 +1,201 @@
+Version 6.9.2
+Date 2026-12-23
+Issues fixes for overlay stability, tracking and  stale overlays.
+
+Version 6.9.1
+Date 2026-12-07
+Vision intelligence module added intelligent tracking to improve Overlay stability for PriceLabel and PackageLabel plugins.
+
+Version 6.9.0
+Date 2026-11-30
+Core Barcode related Plugins e.g Batch Scan, PreviewSelect for added intelligent tracking to improve Overlay stability
+Preview Select Single Auto Return feature timing improvements.
+PreviewSelect Plugin's SetSingleAutoReturnConfig now takes the time related arguments in milli seconds instead of seconds.
+
+Version 6.8.7
+Date 2026-11-02
+CloudAPI module Open Source dependencies updated
+
+Version 6.8.6
+Date 2026-10-27
+Updated Decoder version to 2026.09.11071
+Updated License manager version to 2026.10.392
+
+Version 6.8.5
+Date 2026-09-17
+Updated targetsdk version and compilesdk version to 37(android 17)
+Updated ndk version to 29.0.14206865
+Added consumer rules for CloudAPI, Libuvc, SwiftOCR, SwiftOCRChinese, SwiftOCRJapanese, SwiftOCRKorean, SwiftUSBCamera modules
+
+Version 6.8.4
+Date 2026-09-16
+Offline Software license validation mechanism for the SwiftDecoder SDK on Android
+
+Version 6.8.3
+Date 2026-09-08
+Logging Improvements for CloudAPI and VisionIntelligence modules
+
+Version 6.8.2
+Date 2026-09-01
+Added Support for Orange Colored Postal Symbology
+Added Enable Debug Image configuration to fetch last processed and last decoded Image
+
+Version 6.8.1
+Date 2026-08-24
+Issue Fixes VisionIntelligence Module
+
+Version 6.8.0
+Date 2026-08-07
+Updated License Manager to Version 2026.07.391
+VisionIntelligence Optimization  and Addition of Shipping Label Plugin
+Updated JNI libs for CLoudAPI for updated third party components.
+
+
+Version 6.7.13
+Date 2026-07-10
+Production URL changes for  CloudAPI.
+
+
+Version 6.7.12
+Date 2026-07-01
+Updated OCR feature identifier to SM_Contextual_OCR for enhanced context-aware processing.
+
+
+Version 6.7.8
+Date 2026-06-17
+CloudAPI Issue Fixes
+Vision Intelligence Coverity Issue Fixes.
+
+Version 6.7.2
+Date 2026-06-03
+Updated LM to Version 2026.05.390 enabling License Model Checks
+Updated EZDL version for Coverity Issue Fix
+
+Version 6.7.1
+Date 2026-06-02
+Added CloudAPI module enabling sending images to cloud for analysis
+
+Version 6.7.0
+Date 2026-06-01
+Added Vision Intelligence Module, enabling Intelligent OCR using trained models
+
+Version 6.6.5
+Date 2026-05-28
+Added SINGLE_AUTO_RETURN mode in PreviewSelect plugin to return single detected barcode automatically.
+
+
+Version 6.6.4
+Date 2026-04-27
+Updated LM  to version 2026.04.388  for open source component updates
+Added fix for SwiftFind for overlay seen as bigger on smaller screen size
+
+Version 6.6.3
+Date 2026-04-23
+Added fields for displaying PersonalIDNumber and Nationality for LicenseData class.
+
+Version 6.6.2
+Date 2026-04-17
+DLScanComponent now supports 2 modes for scanning of Driver's License / ID, Single-sided and Both-sided.
+Added DLScanComponentMode for DLScanComponent to select between single-sided and both-sided scanning modes.
+
+Version 6.6.1
+Date 2026-02-18
+License manager update to 2026.02.386
+
+Version 6.6.0
+Date 2026-02-11
+Cyrillic character support for DL library.
+DLDecoder initialization flow is updated internally, hence instance of DLDecoder needs to be created from main thread of integrating application.
+OCR Image API for OpenOCR full preview and  Template OCR
+
+Version 6.5.5
+Date 2025-11-26
+Issue Fixes for 6.5 features
+
+Version 6.5.4
+Date 2025-11-19
+Issue Fixes.
+Updated target SDK version to 36 android-16
+On InternationalDL added API for Anonymization mode to allow fecthing of result fields without any masking of sensitive fields.
+
+Version 6.5.3
+Date 2025-11-17
+Enabled Front Camera Support for Barcode only mode
+
+Version 6.5.2
+Date 2025-11-12
+Updated License Manager version to 2025.11.387
+Updated Barcode Filter mode on OCR to support multiple filter Tags and sequence SerialNumber, IMEI,IMEI1,IMEI2,EID,MAC, PART_NUMBER,SKU,BATCH
+
+Version 6.5.1
+Date 2025-11-07
+-Added support for Automatic Flash Light with new set of API's to enable/disable and configure the Auto Flash Light feature.
+-Added PinchZoom feature to support zoom in/out using pinch gesture on camera preview.Default it is enabled.
+ Also added API to enable/disable the feature and get current zoom ratio while using pinch gesture.
+-Updated SwiftFind plugin to support finding multiple barcodes using template QR or CSV file
+
+Version 6.5.0
+Date 2025-10-27
+Multiple Select feature added to PreviewSelect Plugin to support selection of multiple barcodes in single frame.
+
+
+Version 6.4.2
+Date 2025-10-08
+Updated openssl version 2025.10.386
+Updated Decoder version to 2025.09.11059
+Added New BatchScanAsync Mode for BatchScan Plugin to support returning the results asynchronously through callback as and when decoded instead of waiting for the complete scan to finish.
+Updated DLAgeVerification feature to support return of result without any touch interaction through new callback
+
+Version 6.4.1
+Date 2025-10-06
+Added Age verification automati callback
+
 Version 6.4.0
 Date 2025-09-30
-Added support for 16KB page size for all libs
+Added support for 16KB page size for all libs.
+Updated Trail License for DL library
+
+Version 6.3.7
+Date 2025-06-04
+Issue Fix for Sound and Vibration enable/disbale not working on OCR features.
+Update License Manager to  version 2025.06.382
+
+Version 6.3.6
+Date 2025-05-29
+Issue Fixes for Barcode Filtering feature to detect Serial number using decoded barcode and OCR values
+Issue fixes for template OCR feature, crash on reading template after update to min version as 30
+
+Version 6.3.5
+Date 2025-05-25
+Added Barcode Filtering feature to detect Serial number using decoded barcode and OCR values
+
+Version 6.3.4
+Date 2025-05-22
+Update Decoder version to 2025.03.11057 and Update License Manager to  version 2025.05.381
+NDK version update to r27c
+Updated Trial License Key for DL
+PreviewCount feature Issue fixes
+
+Version 6.3.3
+Date 2025-04-08
+Added new Plugin Master List Scan to scan against the master list
+
+Version 6.3.2
+Date 2025-04-04
+Batch Scan Enhancements to support ResetScan, PauseScan and ResumeScan functionalities on existing scan.
+New Plugin PreviewCount Plugin added to support the grouping of results for similar barcodes and enable cycle counting of multiple frames
+
+Version 6.3.1
+Date 2025-04-04
+Added Support for USB Camera C2105 enabling Barcode,OCR & DL functionalities for image frames on C2105 Camera
+The support for USB is enabled through a separate maven package com.honeywell.swiftusbcamera
+
+Version 6.2.7
+Date 2025-2-25
+- DL Library update
 
 Version 6.2.6
-Date 2024-12-24
+Date 2024-12-18
 - Issue fixes for Undecoded Barcodes ROI detection
 
 Version 6.2.5
